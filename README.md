@@ -36,3 +36,10 @@ See [Releases](https://github.com/A3omrani/MikroTikAIStudio/releases) and [Actio
 API/REST transport, secure keyring, richer validated operations, restore wizard, configuration diff, PDF/Excel native export, multi-router dashboard, network tools, and integration tests against CHR.
 
 RouterOS references: https://help.mikrotik.com/docs/spaces/ROS/pages/328155/Configuration+Management and https://help.mikrotik.com/docs/spaces/ROS/pages/40992852/Backup.
+
+<!-- ui-design-concept -->
+## UI design concept (illustration)
+
+![AI-generated design concept, not an actual screenshot](docs/design-concepts/ui-concept.png)
+
+This is an AI-generated design exploration with illustrative data and possible future features, not a screenshot or evidence of live testing. See the documentation above for current capabilities and limitations.
